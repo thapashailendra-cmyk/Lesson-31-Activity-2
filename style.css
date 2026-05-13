@@ -1,0 +1,28 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: #252525;
+    font-family: Baloo Tamma 2, cursive;
+}
+.m heading {
+    font-family: "Roboto Slab", serif;
+}
+.main-container {
+    height: 100 vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(download\ \(8\).jfif);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.main_row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main_row  h1 {
+    font-size: 5rem;
+}
